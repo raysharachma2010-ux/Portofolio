@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raysha Rachma Putri | Portofolio Pribadi</title>
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --pink-soft: #fce4ec;
+            --pink-medium: #f8bbd0;
+            --pink-dark: #f06292;
+            --text-dark: #4a4a4a;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--pink-soft);
+            color: var(--text-dark);
+            line-height: 1.6;
+            scroll-behavior: smooth;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* Header */
+        header {
+            background-color: var(--white);
+            padding: 1rem 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--pink-dark);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 1rem;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column-reverse;
+            align-items: center;
+            justify-content: center;
+            padding: 100px 5% 50px 5%;
+            text-align: center;
+        }
+
+        .hero-text h1 {
+            font-size: 2.2rem;
+            color: var(--pink-dark);
+            margin-top: 1rem;
+        }
+
+        .hero-text p {
+            font-size: 1rem;
+            margin: 1rem 0 2rem 0;
+        }
+
+        .btn {
+            background-color: var(--pink-dark);
+            color: var(--white);
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: 600;
+            margin: 5px;
+            border: none;
+        }
+
+        /* Profile Image Mobile Friendly */
+        .hero-image-container {
+            width: 250px;
+            height: 320px;
+            position: relative;
+        }
+
+        .hero-image-blob {
+            width: 100%;
+            height: 100%;
+            background-color: var(--pink-medium);
+            border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+            overflow: hidden;
+            border: 6px solid var(--white);
+            animation: morph 8s ease-in-out infinite;
+        }
+
+        .hero-image-blob img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        @keyframes morph {
+            0%, 100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+            50% { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; }
+        }
+
+        /* Section Global */
+        section { padding: 80px 5%; }
+        .section-title { text-align: center; margin-bottom: 2rem; }
+        .section-title h2 { color: var(--pink-dark); border-bottom: 3px solid var(--pink-medium); padding-bottom: 5px; display: inline-block; }
+
+        /* Skills & Portfolio Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .card i { font-size: 2.5rem; color: var(--pink-dark); margin-bottom: 1rem; }
+
+        /* Save Button for Mobile */
+        .save-box {
+            background: var(--pink-medium);
+            margin: 40px 5%;
+            padding: 2rem;
+            border-radius: 20px;
+            text-align: center;
+            color: var(--white);
+        }
+
+        footer {
+            background: var(--white);
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .social a { color: var(--pink-dark); font-size: 1.5rem; margin: 0 10px; }
+
+        @media (min-width: 768px) {
+            header { padding: 1rem 10%; }
+            .hero { flex-direction: row; text-align: left; padding: 0 10%; }
+            .hero-image-container { width: 350px; height: 450px; }
+            .hero-text h1 { font-size: 3.5rem; }
+            section { padding: 100px 10%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Raysha RP</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h2>Halo, Saya</h2>
+            <h1>Raysha Rachma Putri</h1>
+            <p>Seorang yang gemar <strong>membaca, menulis, dan pandai dalam hal teknologi</strong>. Fokus pada masa depan 5G dan IoT.</p>
+            <a href="#about" class="btn">Kenali Saya</a>
+            <a href="https://wa.me/628987967025" class="btn" style="background:transparent; border:2px solid var(--pink-dark); color:var(--pink-dark)">WhatsApp</a>
+        </div>
+        <div class="hero-image-container">
+            <div class="hero-image-blob">
+                <img src="https://raw.githubusercontent.com/raysharachma2010-ux/Portofolio/f4e758f9f55f7a82e0d7942793fef26d8b8e6784/1770201087260.jpg" alt="Foto Raysha Rachma Putri">
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="section-title"><h2>Tentang Saya</h2></div>
+        <div class="card" style="text-align: left;">
+            <p>Saya tertarik pada bidang telekomunikasi, khususnya jaringan komunikasi data, teknologi nirkabel, serta perkembangan 5G dan IoT. Saya memiliki kemampuan analisis dan pemecahan masalah yang baik dalam sistem jaringan.</p>
+            <p style="margin-top:10px">Saya pernah menjabat sebagai <strong>Bendahara Eskul Volly</strong>, yang mengasah ketelitian dan tanggung jawab saya.</p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="section-title"><h2>Keahlian</h2></div>
+        <div class="grid">
+            <div class="card"><i class="fa-solid fa-laptop-code"></i><h3>Teknologi</h3><p>HTML, CSS, JS, Desain Grafis</p></div>
+            <div class="card"><i class="fa-solid fa-users"></i><h3>Soft Skills</h3><p>Komunikasi, Tim, Kreativitas</p></div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="section-title"><h2>Kontak</h2></div>
+        <div class="grid">
+            <div class="card"><i class="fa-solid fa-envelope"></i><p>raysharachma2010@gmail.com</p></div>
+            <div class="card"><i class="fa-brands fa-instagram"></i><p>@rayshashass</p></div>
+        </div>
+    </section>
+
+    <!-- Instruksi Simpan di HP -->
+    <div class="save-box" id="saveSection">
+        <h3>Simpan ke HP Anda</h3>
+        <p style="margin-bottom:15px">Klik tombol di bawah untuk mengunduh file website ini ke folder 'Download' HP Anda.</p>
+        <button onclick="downloadFile()" class="btn" style="background: white; color: var(--pink-dark)">
+            <i class="fa-solid fa-file-arrow-down"></i> Simpan File Website
+        </button>
+    </div>
+
+    <footer>
+        <div class="social">
+            <a href="https://instagram.com/rayshashass"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+        <p>&copy; 2024 Raysha Rachma Putri</p>
+    </footer>
+
+    <script>
+        function downloadFile() {
+            // Mengambil konten HTML lengkap
+            const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+            const blob = new Blob([htmlContent], { type: 'text/html' });
+            const url = window.URL.createObjectURL(blob);
+            
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'Portofolio_Raysha.html';
+            document.body.appendChild(a);
+            a.click();
+            
+            setTimeout(() => {
+                document.body.removeChild(a);
+                window.URL.revokeObjectURL(url);
+            }, 100);
+            
+            alert('File sedang diunduh! Anda bisa membukanya di folder "Download" HP Anda menggunakan aplikasi penampil HTML atau Browser.');
+        }
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
+
